@@ -521,7 +521,7 @@ img { background: var(--line); }
       <a href="https://maps.app.goo.gl/vFheRinPdk6bFAob7" target="_blank" rel="noopener" class="menu-link">
         <svg class="w-4 h-4 flex-shrink-0" style="color:var(--emerald);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="#i-pin"/></svg>
         Konum
-        <span class="text-xs font-normal" style="color:var(--ink-muted);">Ekinci, Antakya</span>
+        <span class="text-xs font-normal" style="color:var(--ink-muted);">Ulucamii, Antakya</span>
       </a>
     </div>
 
@@ -530,6 +530,13 @@ img { background: var(--line); }
         <svg class="w-4 h-4 flex-shrink-0" style="color:var(--emerald);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="#i-phone"/></svg>
         İletişim
         <span class="text-xs font-normal" style="color:var(--ink-muted);">0541 845 00 95</span>
+      </a>
+    </div>
+    <div class="menu-item">
+      <a href="tel:+905350301631" class="menu-link">
+        <svg class="w-4 h-4 flex-shrink-0" style="color:var(--emerald);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><use href="#i-phone"/></svg>
+        İletişim 2
+        <span class="text-xs font-normal" style="color:var(--ink-muted);">0535 030 16 31</span>
       </a>
     </div>
 
@@ -1376,9 +1383,10 @@ img { background: var(--line); }
         <ul class="space-y-3.5 text-sm" style="color:rgba(240,237,232,.6);">
           <li class="flex items-start gap-2.5">
             <svg class="w-4 h-4 mt-0.5 shrink-0"><use href="#i-pin"/></svg>
-            <span>Ekinci, 31180<br>Antakya / Hatay</span>
+            <span>Ulucamii Mah., İstiklal Cd. No:287<br>31060 Antakya / Hatay</span>
           </li>
           <li><a href="tel:+905418450095" class="flex items-center gap-2.5 transition-colors hover:text-white" style="color:rgba(240,237,232,.6);"><svg class="w-4 h-4 shrink-0"><use href="#i-phone"/></svg>0541 845 00 95</a></li>
+          <li><a href="tel:+905350301631" class="flex items-center gap-2.5 transition-colors hover:text-white" style="color:rgba(240,237,232,.6);"><svg class="w-4 h-4 shrink-0"><use href="#i-phone"/></svg>0535 030 16 31</a></li>
           <li><a href="https://wa.me/905418450095?text=Merhaba%2C%20%C3%A7i%C3%A7ek%20sipari%C5%9Fi%20vermek%20istiyorum" target="_blank" rel="noopener" class="flex items-center gap-2.5 transition-colors hover:text-white" style="color:rgba(240,237,232,.6);"><svg class="w-4 h-4 shrink-0" fill="currentColor"><use href="#i-wa"/></svg>0541 845 00 95 (WhatsApp)</a></li>
           <li><a href="https://www.instagram.com/antakyacicekciliklavinia/" target="_blank" rel="noopener" class="flex items-center gap-2.5 transition-colors hover:text-white" style="color:rgba(240,237,232,.6);"><svg class="w-4 h-4 shrink-0" fill="currentColor"><use href="#i-ig"/></svg>@antakyacicekciliklavinia</a></li>
         </ul>
@@ -1533,16 +1541,22 @@ img { background: var(--line); }
   "logo": "https://antakyacicekcilik.com/images/logo.jpeg",
   "image": "https://antakyacicekcilik.com/images/banner.jpg",
   "telephone": "+905418450095",
+  "contactPoint": [
+    {"@type": "ContactPoint", "telephone": "+905418450095", "contactType": "customer service"},
+    {"@type": "ContactPoint", "telephone": "+905350301631", "contactType": "customer service"}
+  ],
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Ulucamii Mah., İstiklal Cd. No:287",
+    "postalCode": "31060",
     "addressLocality": "Antakya",
     "addressRegion": "Hatay",
     "addressCountry": "TR"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 36.2025,
-    "longitude": 36.1597
+    "latitude": 36.20422,
+    "longitude": 36.13917
   },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
