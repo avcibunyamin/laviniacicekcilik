@@ -418,6 +418,15 @@ img { background: var(--line); }
   .btn-pulse { animation:none !important; }
   html { scroll-behavior:auto; }
 }
+
+  .faq-list { display:flex; flex-direction:column; gap:.75rem; }
+  .faq-item { background:var(--surface); border-radius:14px; padding:1.1rem 1.35rem; }
+  .faq-q { cursor:pointer; list-style:none; display:flex; justify-content:space-between; gap:1rem; font-weight:600; }
+  .faq-q::-webkit-details-marker { display:none; }
+  .faq-q::after { content:"+"; color:var(--emerald); font-weight:400; }
+  .faq-item[open] .faq-q::after { content:"−"; }
+  .faq-q:focus-visible { outline:2px solid var(--emerald); outline-offset:4px; border-radius:6px; }
+  .faq-a { margin-top:.75rem; line-height:1.7; }
 </style>
 
 
@@ -1362,6 +1371,56 @@ img { background: var(--line); }
 </section>
 
 
+<!-- ═══ FAQ ═══ -->
+<section id="sss" class="py-20 sm:py-28" style="background:linear-gradient(180deg,var(--cream) 0%,var(--cream-warm) 100%);">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="ornament">
+        <span class="ornament-line"></span>
+        <span class="ornament-diamond"></span>
+        <span class="ornament-line"></span>
+      </div>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] text-ink">Sıkça Sorulan Sorular</h2>
+      <p class="text-dim font-body text-sm mt-3 max-w-md mx-auto">Antakya'da çiçek siparişi, teslimat ve ürünlerimiz hakkında merak edilenler.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Antakya Çiçekçilik Lavinia nedir?</summary>
+        <p class="faq-a text-dim font-body text-sm">Antakya Çiçekçilik Lavinia (Lavinia Flower), Hatay Antakya'da hizmet veren butik bir çiçekçidir. Canlı gül buketleri, buket ve aranjmanlar, kız isteme ve nişan setleri, gelin buketi, saksı bitkileri ve yapay çiçek aranjmanları hazırlar; çikolata, hediyelik ve organizasyon süslemesi hizmetleri de sunar.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Antakya'da aynı gün çiçek teslimatı yapıyor musunuz?</summary>
+        <p class="faq-a text-dim font-body text-sm">Evet. Antakya ve Defne içindeki adreslere aynı gün çiçek teslimatı yapıyoruz. Siparişinizi WhatsApp veya telefonla verdiğinizde teslim adresini ve saatini birlikte netleştiriyoruz.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Nasıl çiçek siparişi verebilirim?</summary>
+        <p class="faq-a text-dim font-body text-sm">Sitedeki ürünün altındaki WhatsApp butonuna dokunun, ürün adı hazır mesajla gelir. Ya da 0541 845 00 95 veya 0535 030 16 31 numaralarını arayın. Teslim adresini, saatini ve karta yazılacak notu iletmeniz yeterli.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Çalışma saatleriniz nedir?</summary>
+        <p class="faq-a text-dim font-body text-sm">Antakya Çiçekçilik Lavinia haftanın her günü 7/24 açıktır. Gece geç saatte veya sabah erken verilen siparişler için de bize ulaşabilirsiniz.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Kız isteme ve nişan için hangi çiçekleri hazırlıyorsunuz?</summary>
+        <p class="faq-a text-dim font-body text-sm">Kız isteme ve nişan için 41'li, 61'li ve 101'li isteme gülü setleri hazırlıyoruz. Setlerde gül buketi, çikolata ve draje bulunur; kırmızı, pembe ve beyaz renk seçenekleri vardır. Nişan ve nikah hediyelikleri de hazırlıyoruz.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Hastaneye çiçek gönderebilir miyim?</summary>
+        <p class="faq-a text-dim font-body text-sm">Evet, Antakya'daki hastanelere çiçek gönderebilirsiniz. Siparişte hastane adını, hastanın adını ve mümkünse oda numarasını yazın. Hastane ziyaretleri için bakımı kolay saksı çiçekleri ve küçük aranjmanlar da öneriyoruz.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Hangi saksı çiçekleri var?</summary>
+        <p class="faq-a text-dim font-body text-sm">Orkide, antoryum, barış çiçeği, saksı gülü, şeflera, monstera, difenbahya, yukka, Atatürk çiçeği, kalanşo, bromelya ve paşa kılıcı gibi saksı bitkileri bulunur. Stok durumu için WhatsApp'tan bilgi alabilirsiniz.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q font-display text-lg text-ink">Fiyat bilgisi nasıl alabilirim?</summary>
+        <p class="faq-a text-dim font-body text-sm">Fiyatlar ürüne, çiçek sayısına ve mevsime göre değiştiği için güncel fiyat bilgisini WhatsApp veya telefonla veriyoruz. Ürünün altındaki WhatsApp butonundan sorduğunuzda hızlıca dönüş yapıyoruz.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
 
 
 <!-- ═══════════════════════════════════════
@@ -1567,6 +1626,78 @@ img { background: var(--line); }
   "hasMap": "https://maps.app.goo.gl/vFheRinPdk6bFAob7",
   "sameAs": [
     "https://www.instagram.com/antakyacicekciliklavinia"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Antakya Çiçekçilik Lavinia nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Antakya Çiçekçilik Lavinia (Lavinia Flower), Hatay Antakya'da hizmet veren butik bir çiçekçidir. Canlı gül buketleri, buket ve aranjmanlar, kız isteme ve nişan setleri, gelin buketi, saksı bitkileri ve yapay çiçek aranjmanları hazırlar; çikolata, hediyelik ve organizasyon süslemesi hizmetleri de sunar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Antakya'da aynı gün çiçek teslimatı yapıyor musunuz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. Antakya ve Defne içindeki adreslere aynı gün çiçek teslimatı yapıyoruz. Siparişinizi WhatsApp veya telefonla verdiğinizde teslim adresini ve saatini birlikte netleştiriyoruz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nasıl çiçek siparişi verebilirim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sitedeki ürünün altındaki WhatsApp butonuna dokunun, ürün adı hazır mesajla gelir. Ya da 0541 845 00 95 veya 0535 030 16 31 numaralarını arayın. Teslim adresini, saatini ve karta yazılacak notu iletmeniz yeterli."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Çalışma saatleriniz nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Antakya Çiçekçilik Lavinia haftanın her günü 7/24 açıktır. Gece geç saatte veya sabah erken verilen siparişler için de bize ulaşabilirsiniz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kız isteme ve nişan için hangi çiçekleri hazırlıyorsunuz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kız isteme ve nişan için 41'li, 61'li ve 101'li isteme gülü setleri hazırlıyoruz. Setlerde gül buketi, çikolata ve draje bulunur; kırmızı, pembe ve beyaz renk seçenekleri vardır. Nişan ve nikah hediyelikleri de hazırlıyoruz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hastaneye çiçek gönderebilir miyim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet, Antakya'daki hastanelere çiçek gönderebilirsiniz. Siparişte hastane adını, hastanın adını ve mümkünse oda numarasını yazın. Hastane ziyaretleri için bakımı kolay saksı çiçekleri ve küçük aranjmanlar da öneriyoruz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hangi saksı çiçekleri var?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Orkide, antoryum, barış çiçeği, saksı gülü, şeflera, monstera, difenbahya, yukka, Atatürk çiçeği, kalanşo, bromelya ve paşa kılıcı gibi saksı bitkileri bulunur. Stok durumu için WhatsApp'tan bilgi alabilirsiniz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fiyat bilgisi nasıl alabilirim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fiyatlar ürüne, çiçek sayısına ve mevsime göre değiştiği için güncel fiyat bilgisini WhatsApp veya telefonla veriyoruz. Ürünün altındaki WhatsApp butonundan sorduğunuzda hızlıca dönüş yapıyoruz."
+      }
+    }
   ]
 }
 </script>
